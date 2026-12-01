@@ -31,9 +31,9 @@ import image_processing as ip
 APP_NAME = "Aplikasi Pengolahan Citra Digital"
 TEAM = "Nama Tim Kamu"
 YEAR = 2025
-MEMBERS = ["Nama Anggota 1 - NIM", "Nama Anggota 2 - NIM", "Nama Anggota 3 - NIM"]
-GITHUB_URL = "https://github.com/"        # TODO: ganti dengan link tim
-YOUTUBE_URL = "https://www.youtube.com/"  # TODO: ganti dengan link tim
+MEMBERS = ["Suci Septy Rahmadina", "Selviana Ananda Putri Tanjung", "Titik Indah"]
+GITHUB_URL = "https://github.com/titikindah/aplikasi-citra-digital"        
+YOUTUBE_URL = "https://youtu.be/67_t7lSCoFE?feature=shared"  
 FILETYPES = [("Image Files", "*.png *.jpg *.jpeg *.bmp *.tif *.tiff *.webp"), ("All Files", "*.*")]
 MAX_STATES = 30   # batas langkah riwayat (selain citra asli)
 
